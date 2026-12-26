@@ -1,0 +1,30 @@
+# The Meridian: Science and Technology
+
+A museum of machines, instruments and inventions to walk through in the browser: 755 real things in 16 rooms around an engine hall, with labels in English, Japanese and Chinese.
+
+**Visit: https://chrisouta.github.io/meridian_science/**
+
+The locomotive "John Bull" stands at the end of the line. Around it are steam engines, spinning wheels, printing presses, telegraphs, light bulbs, calculating machines, clocks, microscopes, telescopes and a pharmacy, and 319 of the small patent models that American inventors once had to send in with their applications. It is a sister of [The Meridian](https://chrisouta.github.io/meridian_museum/), the general museum.
+
+## Walking
+
+| | |
+|---|---|
+| Move | W A S D or the arrow keys; on a touchscreen, the stick at the lower left |
+| Look | drag, or press F for mouse look |
+| Step up to a work | click it |
+| Plan, tours, catalogue | the buttons at the top right |
+
+## Sources and their licences
+
+| Part | Licence |
+|---|---|
+| Pictures of the National Museum of American History, Smithsonian Institution | CC0 |
+| Pictures of the Metropolitan Museum of Art, New York (clocks, watches and related pieces) | CC0 |
+| Fonts | SIL Open Font License |
+| three.js | MIT |
+
+The solid shapes are not scans. Each was worked out by a computer from one photograph: the front shows the real object, while depth, sides and back are estimated.
+
+The source of every picture is named in the museum itself, under each work and in the credits.
+The museums named here were not involved in making this site.
