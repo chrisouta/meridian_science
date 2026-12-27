@@ -1,10 +1,10 @@
-# The Meridian: Science and Technology
+# The Meridian: Science and Invention
 
-A museum of machines, instruments and inventions to walk through in the browser: 755 real things in 16 rooms around an engine hall, with labels in English, Japanese and Chinese.
+A museum of machines, instruments and inventions to walk through in the browser: 743 real things in 16 rooms around an engine hall, with labels in English, Japanese and Chinese.
 
 **Visit: https://chrisouta.github.io/meridian_science/**
 
-The locomotive "John Bull" stands at the end of the line. Around it are steam engines, spinning wheels, printing presses, telegraphs, light bulbs, calculating machines, clocks, microscopes, telescopes and a pharmacy, and 319 of the small patent models that American inventors once had to send in with their applications. It is a sister of [The Meridian](https://chrisouta.github.io/meridian_museum/), the general museum.
+The locomotive "John Bull" stands at the end of the line. Around it are steam engines, spinning wheels, printing presses, telegraphs, light bulbs, calculating machines, clocks, microscopes, telescopes and a pharmacy, and more than 300 of the small patent models that American inventors once had to send in with their applications. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
 
