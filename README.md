@@ -4,6 +4,8 @@ A museum of machines, instruments and inventions to walk through in the browser:
 
 **Visit: https://chrisouta.github.io/meridian_science/**
 
+It is one of fourteen museums in the gardens round a lake. The gate at the end of its garden leads out into [the valley](https://chrisouta.github.io/meridian_museum/), and from there to all the others.
+
 The locomotive "John Bull" stands at the end of the line. Around it are steam engines, spinning wheels, printing presses, telegraphs, light bulbs, calculating machines, clocks, microscopes, telescopes, a pharmacy, and the tuning forks, sirens and resonators that taught people what sound is, and more than 300 of the small patent models that American inventors once had to send in with their applications. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
@@ -13,7 +15,7 @@ The locomotive "John Bull" stands at the end of the line. Around it are steam en
 | Move | W A S D or the arrow keys; on a touchscreen, the stick at the lower left |
 | Look | drag, or press F for mouse look |
 | Step up to a work | click it |
-| Plan, tours, catalogue | the buttons at the top right |
+| Map, tours, catalogue, evening | the buttons at the top right |
 
 ## Sources and their licences
 
